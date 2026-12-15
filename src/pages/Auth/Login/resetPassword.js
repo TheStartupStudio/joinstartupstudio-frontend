@@ -10,7 +10,7 @@ import LTSJourneyEs from '../../../assets/images/lts-journey-es.png'
 import IntlMessages from '../../../utils/IntlMessages'
 import { CustomInput } from '../../../ui/ContentItems'
 import axiosInstance from '../../../utils/AxiosInstance'
-import StartupStudioLogo from '../../../assets/images/Startup Studio Logo v1x1200.png'
+import StartupStudioLogo from '../../../assets/images/tss-logo-stacked.png'
 
 
 const ResetPassword = () => {

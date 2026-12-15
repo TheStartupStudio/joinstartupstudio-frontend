@@ -51,7 +51,7 @@ const ManageContentSite = () => {
   /**
    * Client for edit/fetch: use the content's stored client key when valid.
    * Never parse REACT_APP_SERVER_BASE_URL (that produced "localhost:8000" /
-   * "dev-api.joinstudioos.com" and broke manage-content/full).
+   * "dev-api.joinstartupstudio.com" and broke manage-content/full).
    * Omit client when unknown so the request uses this API's own DB (same as list).
    * Do NOT force client=all for globalId — that requires CLIENTS/CLIENTS_DEV
    * and fails on local/single-DB APIs. Pass globalId alone instead.

@@ -7,7 +7,7 @@ import './index.css'
 import IntlMessages from '../../utils/IntlMessages'
 import { jwtDecode } from 'jwt-decode'
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min'
-import CourseLogo from '../../assets/images/academy-icons/svg/Startup-Studio-Logo.svg'
+import CourseLogo from '../../assets/images/tss-logo-stacked.png'
 import axiosInstance from '../../utils/AxiosInstance'
 import { toast } from 'react-toastify'
 

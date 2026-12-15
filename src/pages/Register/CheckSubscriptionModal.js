@@ -7,7 +7,7 @@ import AcademyBtn from '../../components/AcademyBtn'
 import courseLogo from '../../assets/images/academy-icons/svg/AIE Logo 3x.png'
 import MenuIcon from '../../assets/images/academy-icons/svg/icons8-menu.svg'
 import { trackSubscribe, trackSignUp } from '../../utils/FacebookPixel'
-import StartupStudioLogo from '../../assets/images/Startup Studio Logo v1x1200.png'
+import StartupStudioLogo from '../../assets/images/tss-logo-stacked.png'
 import {
   grantSubscriptionAccess,
   shouldSkipSubscriptionFlow

@@ -1,8 +1,8 @@
 import React from 'react'
-import studioOsLogo from '../../assets/images/studioos-logo-horizontal.png'
+import tssLogo from '../../assets/images/tss-logo-stacked-white.png'
 import './index.css'
 
-const PLATFORM_BASE = 'https://joinstudioos.com'
+const PLATFORM_BASE = 'https://joinstartupstudio.com'
 
 export default function PlatformFooter() {
   return (
@@ -12,8 +12,8 @@ export default function PlatformFooter() {
           <div className='platform-site-footer__brand'>
             <img
               className='platform-site-footer__logo'
-              src={studioOsLogo}
-              alt='StudioOS, Powered by Learn to Start'
+              src={tssLogo}
+              alt='The Startup Studio, Powered by Learn to Start'
             />
             <p>
               A virtual studio where people build themselves. Powered by Learn
@@ -32,7 +32,7 @@ export default function PlatformFooter() {
               </a>
               <a
                 href='https://www.linkedin.com/company/lts-startup-studio'
-                aria-label='StudioOS on LinkedIn'
+                aria-label='The Startup Studio on LinkedIn'
                 target='_blank'
                 rel='noopener noreferrer'
               >
@@ -41,8 +41,8 @@ export default function PlatformFooter() {
                 </svg>
               </a>
               <a
-                href='https://www.instagram.com/joinstudioos'
-                aria-label='StudioOS on Instagram'
+                href='https://www.instagram.com/thestartupstudio/'
+                aria-label='The Startup Studio on Instagram'
                 target='_blank'
                 rel='noopener noreferrer'
               >
@@ -56,7 +56,7 @@ export default function PlatformFooter() {
               </a>
               <a
                 href='https://www.facebook.com/joinstudioos'
-                aria-label='StudioOS on Facebook'
+                aria-label='The Startup Studio on Facebook'
                 target='_blank'
                 rel='noopener noreferrer'
               >
@@ -118,7 +118,8 @@ export default function PlatformFooter() {
 
         <div className='platform-site-footer__bottom'>
           <span>
-            &copy; Learn to Start LLC 2026 | StudioOS, Powered by Learn to Start
+            &copy; Learn to Start LLC 2026 | The Startup Studio, Powered by Learn
+            to Start
           </span>
           <span>
             <a href={`${PLATFORM_BASE}/privacy.html`}>Privacy</a>

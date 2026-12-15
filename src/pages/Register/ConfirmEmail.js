@@ -1,5 +1,5 @@
 import { Link, useHistory } from 'react-router-dom/cjs/react-router-dom.min'
-import CourseLogo from '../../assets/images/academy-icons/svg/Startup-Studio-Logo.svg'
+import CourseLogo from '../../assets/images/tss-logo-stacked.png'
 import visaLogo from '../../assets/images/academy-icons/visa-logo.png'
 import axiosInstance from '../../utils/AxiosInstance'
 import { toast } from 'react-toastify'

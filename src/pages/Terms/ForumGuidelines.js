@@ -1,10 +1,10 @@
 // import StartupStudioLogo from '../../assets/images/academy-icons/SUS OAE Logox800 1.png'
-import StartupStudioLogo from '../../assets/images/Startup Studio Logo v1x1200.png'
+import StartupStudioLogo from '../../assets/images/tss-logo-stacked.png'
 
 const ForumGuidelines = () => {
   return (
     <>
-        <a href='https://joinstudioos.com/' className='logo-register' style={{marginLeft: '2rem'}}>
+        <a href='https://joinstartupstudio.com/' className='logo-register' style={{marginLeft: '2rem'}}>
         <img
           src={StartupStudioLogo}
           alt='course-logo'

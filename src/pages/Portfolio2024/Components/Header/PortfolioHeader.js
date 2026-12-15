@@ -9,8 +9,7 @@ import whoIconColor from '../../../../assets/images/HS-Portfolio-Icons/NavIcon-W
 import whatIconColor from '../../../../assets/images/HS-Portfolio-Icons/NavIcon-WHAT (CL)x1200.png'
 import howIconColor from '../../../../assets/images/HS-Portfolio-Icons/NavIcon-HOW (CL)x1200.png'
 import startIconColor from '../../../../assets/images/HS-Portfolio-Icons/NavIcon-START (CL)x1200.png'
-import StudioOs from '../../../../assets/images/academy-icons/StudioOs.png'
-import AcademyLogo from '../../../../assets/images/academy-icons/academy-logo.png'
+import TssLogo from '../../../../assets/images/tss-logo-stacked.png'
 import { useSelector } from 'react-redux'
 
 function PortfolioHeader(props) {
@@ -23,14 +22,9 @@ function PortfolioHeader(props) {
     <div className='portfolio-main-wrapper portfolio-tss-branded-header'>
       <a className='my-portfolio-logo-container tss-portfolio-logo-container' href='/'>
         <img
-          src={StudioOs}
-          alt='Startup Studio'
+          src={TssLogo}
+          alt='The Startup Studio'
           className='my-portfolio-logo tss-portfolio-logo'
-        />
-        <img
-          src={AcademyLogo}
-          alt='Academy'
-          className='tss-portfolio-academy-logo'
         />
       </a>
       <PortfolioProgressIndicator visibleSections={visibleSections} />
