@@ -11,7 +11,7 @@ import { userLogout, userLogin } from '../../redux'
 import './index.css'
 import MenuIcon from '../../assets/images/academy-icons/svg/icons8-menu.svg'
 import { toggleCollapse } from '../../redux/sidebar/Actions'
-import StartupStudioLogo from '../../assets/images/Startup Studio Logo v1x1200.png'
+import StartupStudioLogo from '../../assets/images/tss-logo-stacked.png'
 import {
   getOrganizationType,
   grantSubscriptionAccess,
@@ -464,7 +464,7 @@ useEffect(() => {
               The Startup Studio
             </p>
             <p className='fs-13 fw-medium text-black'>
-              https://joinstudioos.com/
+              https://joinstartupstudio.com/
             </p>
           </div>
         </div>

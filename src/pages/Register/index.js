@@ -16,7 +16,7 @@ import { toast } from 'react-toastify'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faEye, faEyeSlash } from '@fortawesome/free-solid-svg-icons'
 // import StartupStudioLogo from '../../assets/images/academy-icons/SUS OAE Logox800 1.png'
-import StartupStudioLogo from '../../assets/images/Startup Studio Logo v1x1200.png'
+import StartupStudioLogo from '../../assets/images/tss-logo-stacked.png'
 
 import facebookLogo from '../../assets/images/academy-icons/svg/icons8-facebook.svg'
 import googleLogo from '../../assets/images/academy-icons/svg/icons8-google.svg'
@@ -528,7 +528,7 @@ function RegistrationForm() {
                 <li>
                   <a
                     className="fs-13 fw-medium text-decoration-none text-black"
-                    href="https://joinstudioos.com/"
+                    href="https://joinstartupstudio.com/"
                   >
                     HOME
                   </a>
@@ -536,7 +536,7 @@ function RegistrationForm() {
                 <li>
                   <a
                     className="fs-13 fw-medium text-decoration-none text-black"
-                    href="https://joinstudioos.com/contact.html"
+                    href="https://joinstartupstudio.com/contact.html"
                   >
                     CONTACT US
                   </a>

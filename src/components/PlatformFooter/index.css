@@ -28,11 +28,10 @@
 }
 
 .platform-site-footer__logo {
-  height: 30px;
+  height: 56px;
   width: auto;
   max-width: 100%;
   display: block;
-  filter: brightness(0) invert(1);
 }
 
 .platform-site-footer__brand p {

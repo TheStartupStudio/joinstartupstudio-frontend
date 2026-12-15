@@ -12,10 +12,8 @@ import { toggleCollapse } from '../../redux/sidebar/Actions'
 import axiosInstance from '../../utils/AxiosInstance'
 import { toast } from 'react-toastify'
 import AcademyBtn from '../../components/AcademyBtn'
-import StartupStudioLogo from './../../../public/academy-logo.png'
 import NotificationBell from '../../components/NotificationBell'
-import StudioOs from '../../assets/images/academy-icons/StudioOs.png'
-import AcademyLogo from '../../assets/images/academy-icons/academy-logo.png'
+import TssLogo from '../../assets/images/tss-logo-stacked.png'
 
 
 function AcademyPortfolio() {
@@ -96,11 +94,11 @@ function AcademyPortfolio() {
           <div className='account-page-padding d-flex justify-content-between flex-col-tab align-start-tab gap-3'>
             <div className='d-flex align-items-center gap-3'>
                {!user && (
-              <a href='https://joinstudioos.com/'>
+              <a href='https://joinstartupstudio.com/'>
                       <img
-                        src={AcademyLogo}
-                        alt='course-logo'
-                        style={{ width: '60px', objectFit: 'contain' }}
+                        src={TssLogo}
+                        alt='The Startup Studio'
+                        style={{ width: '160px', objectFit: 'contain' }}
                       />
                     </a>
               )}

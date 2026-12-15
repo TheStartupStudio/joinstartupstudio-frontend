@@ -70,7 +70,7 @@ function DeactivateAccountModal({
           <>
             <p className='mt-5 text-center fw-medium'>
               Your account has been deactivated and you will now be signed out.
-              Thank you for being part of StudioOS.
+              Thank you for being part of The Startup Studio.
             </p>
             <div className='d-flex gap-3 justify-content-center mt-5 mb-3 flex-col-500'>
               <button className='sub-modal-save-btn' onClick={handleLogout}>

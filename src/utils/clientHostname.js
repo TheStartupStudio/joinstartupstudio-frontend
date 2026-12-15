@@ -2,7 +2,7 @@ import { getClientsConfigUrl } from './getBaseURL'
 
 /**
  * First hostname label when the app is on a tenant subdomain
- * (e.g. fma.joinstudioos.com → "fma"). Null for localhost or bare host.
+ * (e.g. fma.joinstartupstudio.com → "fma"). Null for localhost or bare host.
  */
 export function getHostnameSubdomainLabel() {
   if (typeof window === 'undefined') return null
@@ -71,7 +71,7 @@ export function usesAllClientsDefault() {
 /**
  * True for real tenant/API client keys (fma, academy, local, all).
  * Rejects hostnames/URLs mistakenly taken from REACT_APP_SERVER_BASE_URL
- * (e.g. "localhost:8000", "dev-api.joinstudioos.com").
+ * (e.g. "localhost:8000", "dev-api.joinstartupstudio.com").
  */
 export function isValidApiClientKey(value) {
   if (value == null) return false

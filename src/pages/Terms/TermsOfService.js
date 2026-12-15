@@ -1,11 +1,11 @@
 // import StartupStudioLogo from '../../assets/images/academy-icons/SUS OAE Logox800 1.png'
-import StartupStudioLogo from '../../assets/images/Startup Studio Logo v1x1200.png'
+import StartupStudioLogo from '../../assets/images/tss-logo-stacked.png'
 
 
 const TermsOfService = () => {
   return (
     <>
-      <a href='https://joinstudioos.com/' className='logo-register'>
+      <a href='https://joinstartupstudio.com/' className='logo-register'>
         <img
           src={StartupStudioLogo}
           alt='course-logo'
@@ -20,18 +20,18 @@ const TermsOfService = () => {
         <p className='text-sm text-gray-500 mb-8'>Last Updated: January 1, 2026</p>
 
         <p className='mb-4'>
-          Welcome to StudioOS (the "Website") and all services made
-          available through joinstudioos.com (collectively, the "Studio
-          Services"). StudioOS is owned and operated by the
+          Welcome to The Startup Studio (the "Website") and all services made
+          available through joinstartupstudio.com (collectively, the "Studio
+          Services"). The Startup Studio is owned and operated by the
           organization behind this Website ("we", "us", "our", or "The Startup
-          Studio"). StudioOS is owned and operated by Learn to Start
+          Studio"). The Startup Studio is owned and operated by Learn to Start
           LLC.
         </p>
         <p className='mb-4'>
           These Terms and Conditions ("Terms") govern your access to and use of
           the Website, digital learning platform, community features, content,
           coaching tools, feedback tools, and all other interactive features and
-          services provided by StudioOS (collectively, the
+          services provided by The Startup Studio (collectively, the
           "Services").
         </p>
         <p className='mb-4'>
@@ -44,7 +44,7 @@ const TermsOfService = () => {
         <h2 className='text-xl font-semibold mt-6 mb-2'>1. Acceptance of Terms</h2>
         <p className='mb-4'>
           These Terms constitute a legally binding contract between you ("you",
-          "your", or "Studio Builder") and StudioOS. If you are acting
+          "your", or "Studio Builder") and The Startup Studio. If you are acting
           on behalf of an organization or as a guardian for a minor, you
           represent that you have the authority to bind that entity or minor to
           these Terms.
@@ -58,7 +58,7 @@ const TermsOfService = () => {
 
         <h2 className='text-xl font-semibold mt-6 mb-2'>2. Description of Services</h2>
         <p className='mb-2'>
-          StudioOS provides an online platform designed to help
+          The Startup Studio provides an online platform designed to help
           individuals:
         </p>
         <ul className='list-disc list-inside mb-4'>
@@ -76,7 +76,7 @@ const TermsOfService = () => {
           <li>Access a community of peers and supportive resources; and</li>
           <li>
             Progress toward entrepreneurial readiness, personal brand
-            development, or startup exploration.(joinstudioos.com)
+            development, or startup exploration.(joinstartupstudio.com)
           </li>
         </ul>
         <p className='mb-4'>
@@ -89,7 +89,7 @@ const TermsOfService = () => {
         <h2 className='text-xl font-semibold mt-6 mb-2'>3. Privacy Policy</h2>
         <p className='mb-4'>
           Your use of the Services is also governed by our Privacy Policy, which
-          is incorporated into these Terms by reference. StudioOS
+          is incorporated into these Terms by reference. The Startup Studio
           collects, processes, and stores your personal information in
           accordance with that policy.
         </p>
@@ -123,7 +123,7 @@ const TermsOfService = () => {
         </p>
         <p className='mb-4'>
           We may offer registration through third-party services (e.g., social
-          login). By doing so, you authorize StudioOS to access the
+          login). By doing so, you authorize The Startup Studio to access the
           information provided by that third party in accordance with the third
           party's terms.
         </p>
@@ -132,7 +132,7 @@ const TermsOfService = () => {
           5. Subscription, Fees, and Payment
         </h2>
         <p className='mb-2'>
-          StudioOS may offer free trials, subscription plans, or paid
+          The Startup Studio may offer free trials, subscription plans, or paid
           Services. Unless otherwise stated, all fees are:
         </p>
         <ul className='list-disc list-inside mb-4'>
@@ -158,7 +158,7 @@ const TermsOfService = () => {
           Content") - remain your property.
         </p>
         <p className='mb-2'>
-          However, by submitting User Content, you grant StudioOS a
+          However, by submitting User Content, you grant The Startup Studio a
           worldwide, non-exclusive, royalty-free, sublicensable, transferable
           license to:
         </p>
@@ -213,7 +213,7 @@ const TermsOfService = () => {
           8. Intellectual Property
         </h2>
         <p className='mb-2'>
-          StudioOS and its licensors own all rights, title, and
+          The Startup Studio and its licensors own all rights, title, and
           interest in the Services, including:
         </p>
         <ul className='list-disc list-inside mb-4'>
@@ -231,7 +231,7 @@ const TermsOfService = () => {
         <p className='mb-4'>
           The Services may include links to third-party content, tools, or
           resources that we do not control. These links are provided for
-          convenience only, and StudioOS is not responsible for the
+          convenience only, and The Startup Studio is not responsible for the
           accuracy, reliability, legality, or quality of third-party content.
         </p>
         <p className='mb-4'>Your use of such linked services is at your own risk.</p>
@@ -254,7 +254,7 @@ const TermsOfService = () => {
         <h2 className='text-xl font-semibold mt-6 mb-2'>11. Limitation of Liability</h2>
         <p className='mb-4'>
           TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL
-          StudioOS OR ITS AFFILIATES BE LIABLE FOR ANY INDIRECT,
+          The Startup Studio OR ITS AFFILIATES BE LIABLE FOR ANY INDIRECT,
           INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES ARISING OUT
           OF YOUR USE OF THE SERVICES, EVEN IF ADVISED OF THE POSSIBILITY OF
           SUCH DAMAGES.
@@ -267,7 +267,7 @@ const TermsOfService = () => {
 
         <h2 className='text-xl font-semibold mt-6 mb-2'>12. Indemnification</h2>
         <p className='mb-2'>
-          You agree to indemnify and hold harmless StudioOS and its
+          You agree to indemnify and hold harmless The Startup Studio and its
           officers, employees, agents, and partners from all claims,
           liabilities, losses, damages, and expenses (including legal fees)
           arising from:
@@ -320,8 +320,8 @@ const TermsOfService = () => {
 
         <h2 className='text-xl font-semibold mt-6 mb-2'>16. Contact Information</h2>
         <p className='mb-2'>For questions about these Terms or other inquiries:</p>
-        <p className='mb-1'>StudioOS</p>
-        <p className='mb-4'>support@joinstudioos.com</p>
+        <p className='mb-1'>The Startup Studio</p>
+        <p className='mb-4'>support@joinstartupstudio.com</p>
 
         <p className='mb-4'>
           By using the Studio Services, you acknowledge that you have read,

@@ -3,7 +3,7 @@ import { useDispatch, useSelector } from 'react-redux'
 import { useHistory } from 'react-router-dom'
 import Select from 'react-select'
 // import AcademyLogo from '../../assets/images/academy-icons/svg/Startup-Studio-Logo.svg'
-import AcademyLogo from '../../assets/images/Startup Studio Logo v1x1200.png'
+import AcademyLogo from '../../assets/images/tss-logo-stacked.png'
 
 import profilePic from '../../assets/images/academy-icons/profile.jpeg'
 import CourseProgress from '../../components/CourseProgress/CourseProgress'
