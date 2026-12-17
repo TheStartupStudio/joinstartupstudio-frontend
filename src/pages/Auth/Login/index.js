@@ -247,7 +247,7 @@ const ChooseLogin = () => {
               <li>
                 <a
                   className='fs-13 fw-medium text-decoration-none text-black'
-                  href='https://joinstudioos.com/'
+                  href='https://joinstartupstudio.com/'
                 >
                   HOME
                 </a>
@@ -255,7 +255,7 @@ const ChooseLogin = () => {
               <li>
                 <a
                   className='fs-13 fw-medium text-decoration-none text-black'
-                  href='https://joinstudioos.com/contact.html'
+                  href='https://joinstartupstudio.com/contact.html'
                 >
                   CONTACT US
                 </a>
